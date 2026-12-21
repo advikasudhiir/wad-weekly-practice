@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CampusBite - Place Order</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            margin-bottom: 0;
+        }
+
+        h1 span {
+            color: darkorange;
+        }
+
+        fieldset {
+            margin-bottom: 12px;
+            padding: 12px;
+        }
+
+        table {
+            width: 100%;
+        }
+
+        td {
+            padding: 6px;
+            vertical-align: top;
+        }
+
+        input, select, textarea {
+            padding: 5px;
+        }
+
+        .submit {
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>♧ Campus<span>Bite</span></h1>
+        <b>The VNRVJIET Campus Canteen</b>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="menu.html">Menu</a> |
+        <a href="order.html">Place Order</a>
+    </nav>
+
+    <hr>
+
+    <h1 style="color:black;">Place Your Canteen Order</h1>
+
+    <p>Choose your food and preferred pickup time.</p>
+    <i>* indicates a required field.</i>
+
+    <form action="#" method="get">
+
+        <!-- STUDENT DETAILS -->
+        <fieldset>
+            <legend><b>Student Details</b></legend>
+
+            <table>
+                <tr>
+                    <td>
+                        <b>Student Name <span style="color:red;">*</span></b><br>
+                        <input type="text" name="studentName"
+                        placeholder="Enter your name" required>
+                    </td>
+
+                    <td>
+                        <b>Department</b><br>
+                        <select name="department">
+                            <option value="">Select Department</option>
+                            <option>CSE</option>
+                            <option>IT</option>
+                            <option>CS</option>
+                            <option>ECE</option>
+                            <option>EEE</option>
+                            <option>Mechanical</option>
+                            <option>Civil</option>
+                        </select>
+                    </td>
+
+                    <td>
+                        <b>Year</b><br>
+                        <select name="year">
+                            <option value="">Select Year</option>
+                            <option>First Year</option>
+                            <option>Second Year</option>
+                            <option>Third Year</option>
+                            <option>Fourth Year</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <!-- ORDER DETAILS -->
+        <fieldset>
+            <legend><b>Order Details</b></legend>
+
+            <table>
+                <tr>
+                    <td>
+                        <b>Food Item <span style="color:red;">*</span></b><br>
+                        <select name="foodItem" required>
+                            <option value="">Select Food Item</option>
+                            <option>Idli</option>
+                            <option>Dosa</option>
+                            <option>Veg Meals</option>
+                            <option>Hyderabadi Biryani</option>
+                            <option>Veg Sandwich</option>
+                            <option>Fresh Lime Juice</option>
+                        </select>
+                    </td>
+
+                    <td>
+                        <b>Quantity <span style="color:red;">*</span></b><br>
+                        <input type="number" name="quantity"
+                        value="1" min="1" required>
+                    </td>
+
+                    <td>
+                        <b>Pickup Date <span style="color:red;">*</span></b><br>
+                        <input type="date" name="pickupDate" required>
+                    </td>
+
+                    <td>
+                        <b>Pickup Time <span style="color:red;">*</span></b><br>
+                        <input type="time" name="pickupTime" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">
+                        <b>Pickup Preference</b><br>
+
+                        <input type="radio" name="preference"
+                        value="Dine-in" checked> Dine-in
+
+                        <input type="radio" name="preference"
+                        value="Takeaway"> Takeaway
+                    </td>
+
+                    <td colspan="2">
+                        <b>Additional Preferences</b><br>
+
+                        <input type="checkbox" name="lessSpicy"
+                        value="Yes"> Less Spicy
+
+                        <input type="checkbox" name="noOnion"
+                        value="Yes"> No Onion
+
+                        <input type="checkbox" name="cutlery"
+                        value="Yes"> Include Cutlery
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <!-- SPECIAL INSTRUCTIONS -->
+        <fieldset>
+            <legend><b>Special Instructions</b></legend>
+
+            <b>Additional Notes</b><br>
+
+            <textarea name="notes" rows="3" cols="80"
+            placeholder="Any special instructions?"></textarea>
+        </fieldset>
+
+        <input type="submit" value="Submit Order" class="submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <p><a href="menu.html">Back to Menu</a></p>
+
+    <hr>
+
+    <footer>
+        <p>College Website:
+        <a href="https://vnrvjiet.ac.in/">vnrvjiet.ac.in</a></p>
+
+        <p>© CampusBite</p>
+    </footer>
+
+</body>
+</html>
+
